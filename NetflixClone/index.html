@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StreamFlix | Movie Streaming UI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="logo">STREAMFLIX</div>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#trending">Trending</a>
+            <a href="#popular">Popular</a>
+            <a href="#mylist">My List</a>
+        </nav>
+
+        <div class="nav-actions">
+
+            <button id="searchBtn" class="icon-btn">
+                🔍
+            </button>
+
+            <button id="profileBtn" class="profile-btn">
+                👤
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= SEARCH ================= -->
+
+    <div id="searchBox" class="search-box">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search movies..."
+        >
+
+    </div>
+
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="featured">
+                #1 IN MOVIES TODAY
+            </p>
+
+            <h1>
+                THE LAST<br>
+                ADVENTURE
+            </h1>
+
+            <p class="hero-info">
+                2026 &nbsp; • &nbsp; 16+ &nbsp; • &nbsp;
+                Action &nbsp; • &nbsp; 2h 18m
+            </p>
+
+            <p class="hero-description">
+                A fearless explorer embarks on an unforgettable
+                journey across unknown lands to save the people
+                he loves.
+            </p>
+
+            <div class="hero-buttons">
+
+                <button id="playBtn" class="play-btn">
+                    ▶ Play
+                </button>
+
+                <button id="infoBtn" class="info-btn">
+                    ⓘ More Info
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main>
+
+
+        <!-- ================= TRENDING ================= -->
+
+        <section id="trending" class="movie-section">
+
+            <div class="section-title">
+
+                <h2>
+                    Trending Now
+                </h2>
+
+                <button
+                    class="scroll-btn"
+                    data-target="trendingList"
+                >
+                    →
+                </button>
+
+            </div>
+
+
+            <div
+                class="movie-list"
+                id="trendingList"
+            >
+
+
+                <!-- MOVIE 1 -->
+
+                <div
+                    class="movie-card"
+                    data-title="Shadow Mission"
+                    data-genre="Action"
+                >
+
+                    <img
+                        src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=500&q=80"
+                        alt="Shadow Mission"
+                    >
+
+                    <h3>
+                        Shadow Mission
+                    </h3>
+
+                    <p>
+                        Action • 2026
+                    </p>
+
+                </div>
+
+
+                <!-- MOVIE 2 -->
+
+                <div
+                    class="movie-card"
+                    data-title="The Unknown"
+                    data-genre="Thriller"
+                >
+
+                    <img
+                        src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=500&q=80"
+                        alt="The Unknown"
+                    >
+
+                    <h3>
+                        The Unknown
+                    </h3>
+
+                    <p>
+                        Thriller • 2026
+                    </p>
+
+                </div>
+
+
+                <!-- MOVIE 3 -->
+
+                <div
+                    class="movie-card"
+                    data-title="Beyond Earth"
+                    data-genre="Sci-Fi"
+                >
+
+                    <img
+                        src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=500&q=80"
+                        alt="Beyond Earth"
+                    >
+
+                    <h3>
+                        Beyond Earth
+                    </h3>
+
+                    <p>
+                        Sci-Fi • 2026
+                    </p>
+
+                </div>
+
+
+                <!-- MOVIE 4 -->
+
+                <div
+                    class="movie-card"
+                    data-title="Lost Kingdom"
+                    data-genre="Adventure"
+                >
+
+                    <img
+                        src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=500&q=80"
+                        alt="Lost Kingdom"
+                    >
+
+                    <h3>
+                        Lost Kingdom
+                    </h3>
+
+                    <p>
+                        Adventure • 2026
+                    </p>
+
+                </div>
+
+
+                <!-- MOVIE 5 -->
+
+                <div
+                    class="movie-card"
+                    data-title="Dark Horizon"
+                    data-genre="Drama"
+                >
+
+                    <img
+                        src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=500&q=80"
+                        alt="Dark Horizon"
+                    >
+
+                    <h3>
+                        Dark Horizon
+                    </h3>
+
+                    <p>
+                        Drama • 2026
+                    </p>
+
+                </div>
+
+
+                <!-- MOVIE 6 -->
+
+                <div
+                    class="movie-card"
+                    data-title="Final Code"
+                    data-genre="Tech"
+                >
+
+                    <img
+                        src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=500&q=80"
+                        alt="Final Code"
+                    >
+
+                    <h3>
+                        Final Code
+                    </h3>
+
+                    <p>
+                        Tech • 2026
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= POPULAR ================= -->
+
+        <section
+            id="popular"
+            class="movie-section"
+        >
+
+            <div class="section-title">
+
+                <h2>
+                    Popular on StreamFlix
+                </h2>
+
+                <button
+                    class="scroll-btn"
+                    data-target="popularList"
+                >
+                    →
+                </button>
+
+            </div>
+
+
+            <div
+                class="movie-list"
+                id="popularList"
+            >
+
+
+                <!-- MOVIE 7 -->
+
+                <div
+                    class="movie-card"
+                    data-title="Midnight City"
+                    data-genre="Crime"
+                >
+
+                    <img
+                        src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=500&q=80"
+                        alt="Midnight City"
+                    >
+
+                    <h3>
+                        Midnight City
+                    </h3>
+
+                    <p>
+                        Crime • 2026
+                    </p>
+
+                </div>
+
+
+                <!-- MOVIE 8 -->
+
+                <div
+                    class="movie-card"
+                    data-title="Ocean Deep"
+                    data-genre="Adventure"
+                >
+
+                    <img
+                        src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=500&q=80"
+                        alt="Ocean Deep"
+                    >
+
+                    <h3>
+                        Ocean Deep
+                    </h3>
+
+                    <p>
+                        Adventure • 2026
+                    </p>
+
+                </div>
+
+
+                <!-- MOVIE 9 -->
+
+                <div
+                    class="movie-card"
+                    data-title="The Heist"
+                    data-genre="Action"
+                >
+
+                    <img
+                        src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=500&q=80"
+                        alt="The Heist"
+                    >
+
+                    <h3>
+                        The Heist
+                    </h3>
+
+                    <p>
+                        Action • 2026
+                    </p>
+
+                </div>
+
+
+                <!-- MOVIE 10 -->
+
+                <div
+                    class="movie-card"
+                    data-title="Parallel World"
+                    data-genre="Sci-Fi"
+                >
+
+                    <img
+                        src="https://images.unsplash.com/photo-1534791547706-9f08a6f9c2b7?auto=format&fit=crop&w=500&q=80"
+                        alt="Parallel World"
+                    >
+
+                    <h3>
+                        Parallel World
+                    </h3>
+
+                    <p>
+                        Sci-Fi • 2026
+                    </p>
+
+                </div>
+
+
+                <!-- MOVIE 11 -->
+
+                <div
+                    class="movie-card"
+                    data-title="Wild Road"
+                    data-genre="Drama"
+                >
+
+                    <img
+                        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=500&q=80"
+                        alt="Wild Road"
+                    >
+
+                    <h3>
+                        Wild Road
+                    </h3>
+
+                    <p>
+                        Drama • 2026
+                    </p>
+
+                </div>
+
+
+                <!-- MOVIE 12 -->
+
+                <div
+                    class="movie-card"
+                    data-title="Zero Hour"
+                    data-genre="Thriller"
+                >
+
+                    <img
+                        src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=500&q=80"
+                        alt="Zero Hour"
+                    >
+
+                    <h3>
+                        Zero Hour
+                    </h3>
+
+                    <p>
+                        Thriller • 2026
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= CONTINUE WATCHING ================= -->
+
+        <section
+            id="mylist"
+            class="movie-section"
+        >
+
+            <div class="section-title">
+
+                <h2>
+                    Continue Watching
+                </h2>
+
+            </div>
+
+
+            <div class="continue-card">
+
+                <div class="continue-poster">
+
+                    ▶
+
+                </div>
+
+
+                <div class="continue-info">
+
+                    <h3>
+                        The Last Adventure
+                    </h3>
+
+                    <p>
+                        Season 1 • Episode 4
+                    </p>
+
+
+                    <div class="progress">
+
+                        <div class="progress-bar"></div>
+
+                    </div>
+
+
+                    <small>
+                        32 minutes remaining
+                    </small>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ================= MODAL ================= -->
+
+    <div
+        id="movieModal"
+        class="modal"
+    >
+
+        <div class="modal-content">
+
+
+            <button
+                id="closeModal"
+                class="close-btn"
+            >
+                ×
+            </button>
+
+
+            <div class="modal-poster">
+
+            </div>
+
+
+            <div class="modal-details">
+
+                <h2>
+                    The Last Adventure
+                </h2>
+
+
+                <p>
+                    2026 • 16+ • Action • Adventure
+                </p>
+
+
+                <p>
+                    Follow an explorer through a dangerous world
+                    filled with mystery, challenges and unexpected
+                    discoveries.
+                </p>
+
+
+                <button class="play-btn">
+
+                    ▶ Play Now
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="logo">
+            STREAMFLIX
+        </div>
+
+        <p>
+            UI Clone Project • Built with HTML, CSS & JavaScript
+        </p>
+
+        <p>
+            © 2026 Saisree
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
