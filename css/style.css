@@ -1,0 +1,605 @@
+/* =========================================
+   GLOBAL
+========================================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+  color: white;
+
+  background:
+    radial-gradient(
+      circle at top left,
+      #312e81 0,
+      #111827 35%,
+      #020617 100%
+    );
+}
+
+section,
+header {
+  scroll-margin-top: 90px;
+}
+
+
+/* =========================================
+   BACKGROUND
+========================================= */
+
+.bg-grad {
+  position: fixed;
+  inset: 0;
+
+  pointer-events: none;
+
+  background:
+    radial-gradient(
+      circle at 10% 20%,
+      rgba(99, 102, 241, 0.18),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 90% 70%,
+      rgba(139, 92, 246, 0.15),
+      transparent 30%
+    );
+
+  z-index: -3;
+}
+
+.blob {
+  position: fixed;
+
+  width: 300px;
+  height: 300px;
+
+  border-radius: 50%;
+
+  filter: blur(90px);
+
+  opacity: 0.15;
+
+  pointer-events: none;
+
+  z-index: -2;
+}
+
+.blob-1 {
+  top: 10%;
+  left: -100px;
+
+  background: #6366f1;
+}
+
+.blob-2 {
+  right: -100px;
+  bottom: 10%;
+
+  background: #8b5cf6;
+}
+
+
+/* =========================================
+   GLASS EFFECT
+========================================= */
+
+.glassy {
+  background: rgba(255, 255, 255, 0.07);
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  backdrop-filter: blur(18px);
+
+  -webkit-backdrop-filter: blur(18px);
+
+  border-radius: 20px;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  border-radius: 16px;
+}
+
+.glassy-badge {
+  background: rgba(255, 255, 255, 0.08);
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  color: white;
+
+  padding: 8px 12px;
+}
+
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+  background: rgba(2, 6, 23, 0.75);
+
+  backdrop-filter: blur(15px);
+
+  -webkit-backdrop-filter: blur(15px);
+}
+
+.navbar .nav-link {
+  color: rgba(255, 255, 255, 0.75);
+
+  transition: 0.25s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: white;
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero-section {
+  min-height: 85vh;
+
+  display: flex;
+
+  align-items: center;
+}
+
+.profile-card {
+  border-radius: 24px;
+}
+
+.profile-avatar {
+  width: 120px;
+  height: 120px;
+
+  margin: auto;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  font-size: 2.2rem;
+
+  font-weight: 800;
+
+  background:
+    linear-gradient(
+      135deg,
+      #6366f1,
+      #8b5cf6
+    );
+
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.3);
+
+  border: 3px solid rgba(255, 255, 255, 0.2);
+}
+
+.eyebrow {
+  display: inline-block;
+
+  margin-bottom: 10px;
+
+  font-size: 0.75rem;
+
+  letter-spacing: 2px;
+
+  font-weight: 700;
+
+  color: #a5b4fc;
+}
+
+
+/* =========================================
+   INFO
+========================================= */
+
+.info {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  border-radius: 14px;
+}
+
+
+/* =========================================
+   SKILLS
+========================================= */
+
+.skill-group {
+  border-radius: 16px;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.skill-group:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.skill-list,
+.tech-tags {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 7px;
+}
+
+.skill-list span,
+.tech-tags span {
+  display: inline-block;
+
+  padding: 6px 11px;
+
+  border-radius: 999px;
+
+  font-size: 0.8rem;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
+/* =========================================
+   TIMELINE
+========================================= */
+
+.timeline {
+  position: relative;
+}
+
+.timeline-item {
+  position: relative;
+
+  padding-left: 28px;
+
+  margin-bottom: 25px;
+}
+
+.timeline-item::before {
+  content: "";
+
+  position: absolute;
+
+  left: 5px;
+  top: 15px;
+
+  width: 2px;
+
+  height: calc(100% + 25px);
+
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.timeline-item:last-child::before {
+  display: none;
+}
+
+.timeline-dot {
+  position: absolute;
+
+  left: 0;
+  top: 10px;
+
+  width: 12px;
+  height: 12px;
+
+  border-radius: 50%;
+
+  background: #818cf8;
+
+  box-shadow:
+    0 0 15px rgba(129, 140, 248, 0.8);
+}
+
+
+/* =========================================
+   PROJECTS
+========================================= */
+
+.project-card {
+  border-radius: 18px;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-7px);
+
+  box-shadow:
+    0 20px 45px rgba(0, 0, 0, 0.25);
+}
+
+.project-icon {
+  width: 50px;
+  height: 50px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 15px;
+
+  border-radius: 14px;
+
+  background:
+    rgba(99, 102, 241, 0.2);
+
+  font-size: 1.4rem;
+}
+
+
+/* =========================================
+   CERTIFICATIONS
+========================================= */
+
+.cert-item {
+  transition: transform 0.2s ease;
+}
+
+.cert-item:hover {
+  transform: translateX(5px);
+}
+
+
+/* =========================================
+   CONTACT
+========================================= */
+
+.contact-links {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 5px;
+}
+
+.contact-link {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 10px 0;
+
+  text-decoration: none;
+
+  color: rgba(255, 255, 255, 0.8);
+
+  transition: 0.2s ease;
+}
+
+.contact-link:hover {
+  color: white;
+
+  transform: translateX(4px);
+}
+
+.contact-link i {
+  font-size: 1.2rem;
+}
+
+
+/* =========================================
+   FORM
+========================================= */
+
+.glass-input {
+  background: rgba(255, 255, 255, 0.06);
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  color: white;
+}
+
+.glass-input:focus {
+  background: rgba(255, 255, 255, 0.08);
+
+  color: white;
+
+  border-color: #818cf8;
+
+  box-shadow:
+    0 0 0 0.2rem rgba(99, 102, 241, 0.15);
+}
+
+.glass-input::placeholder {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.btn {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+  border-top:
+    1px solid rgba(255, 255, 255, 0.08);
+}
+
+
+/* =========================================
+   LIGHT MODE
+========================================= */
+
+body.light-mode {
+  color: #172033;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f8fafc,
+      #eef2ff
+    );
+}
+
+body.light-mode .navbar {
+  background: rgba(255, 255, 255, 0.85);
+}
+
+body.light-mode .navbar-brand,
+body.light-mode .nav-link {
+  color: #172033 !important;
+}
+
+body.light-mode .glassy {
+  background: rgba(255, 255, 255, 0.75);
+
+  border-color: rgba(0, 0, 0, 0.08);
+}
+
+body.light-mode .glass-card {
+  background: rgba(255, 255, 255, 0.6);
+
+  border-color: rgba(0, 0, 0, 0.08);
+}
+
+body.light-mode .text-white-50,
+body.light-mode .text-white-75 {
+  color: rgba(23, 32, 51, 0.65) !important;
+}
+
+body.light-mode .glassy-badge {
+  color: #172033;
+
+  background: rgba(0, 0, 0, 0.04);
+
+  border-color: rgba(0, 0, 0, 0.08);
+}
+
+body.light-mode .btn-outline-light {
+  color: #172033;
+
+  border-color: rgba(0, 0, 0, 0.2);
+}
+
+body.light-mode .btn-outline-light:hover {
+  color: white;
+}
+
+body.light-mode .contact-link {
+  color: #172033;
+}
+
+body.light-mode .contact-link:hover {
+  color: #4f46e5;
+}
+
+body.light-mode .glass-input {
+  color: #172033;
+
+  background: rgba(255, 255, 255, 0.8);
+
+  border-color: rgba(0, 0, 0, 0.12);
+}
+
+body.light-mode .glass-input::placeholder {
+  color: rgba(23, 32, 51, 0.45);
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 991px) {
+
+  .hero-section {
+    min-height: auto;
+  }
+
+  .navbar .nav-link {
+    padding: 10px 0;
+  }
+
+}
+
+
+@media (max-width: 767px) {
+
+  .display-6 {
+    font-size: 2rem;
+  }
+
+  .profile-avatar {
+    width: 100px;
+    height: 100px;
+
+    font-size: 1.8rem;
+  }
+
+  .project-card {
+    padding: 20px !important;
+  }
+
+  .timeline-item {
+    padding-left: 24px;
+  }
+
+}
+
+
+@media (max-width: 400px) {
+
+  .btn {
+    font-size: 0.82rem;
+  }
+
+  .hero-section h1 {
+    font-size: 1.7rem;
+  }
+
+}
